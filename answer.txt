@@ -1,4 +1,4 @@
 -- Email
 git config --global user.mail "<mail>"
 -- user name
-git config --global user.name "<name>"
+git config --global user.name "<name>1"
